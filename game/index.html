@@ -1,0 +1,54 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>LAST PASS: THE BREAKTHROUGH</title>
+<style>
+  html, body { margin: 0; height: 100%; overflow: hidden; background: #0a0f1e; }
+  #game { position: fixed; inset: 0; margin: auto; width: min(100vw, 177.78vh); height: min(100vh, 56.25vw); display: block; touch-action: none; background: #0a0f1e; }
+  #status { position: absolute; width: 1px; height: 1px; overflow: hidden; clip-path: inset(50%); white-space: nowrap; }
+</style>
+</head>
+<body>
+<canvas id="game" width="960" height="540" aria-label="LAST PASS: THE BREAKTHROUGH — a 5v5 soccer game. Move with WASD or arrows, J to pass, hold K to shoot, L to sprint, Space to switch player, R to restart."></canvas>
+<p id="status" role="status" aria-live="polite"></p>
+<pre id="selftest" style="display:none"></pre>
+<script src="src/core/consts.js"></script>
+<script src="src/core/rng.js"></script>
+<script src="src/core/mathx.js"></script>
+<script src="src/core/fixedloop.js"></script>
+<script src="src/core/input.js"></script>
+<script src="src/core/keymap.js"></script>
+<script src="src/sim/pitch.js"></script>
+<script src="src/sim/ball.js"></script>
+<script src="src/sim/player.js"></script>
+<script src="src/sim/stamina.js"></script>
+<script src="src/sim/controls.js"></script>
+<script src="src/sim/passing.js"></script>
+<script src="src/sim/shooting.js"></script>
+<script src="src/sim/tackle.js"></script>
+<script src="src/sim/chain.js"></script>
+<script src="src/sim/thirdman.js"></script>
+<script src="src/sim/goalkeeper.js"></script>
+<script src="src/sim/formation.js"></script>
+<script src="src/sim/ai.js"></script>
+<script src="src/sim/rules.js"></script>
+<script src="src/sim/match.js"></script>
+<script src="src/sim/stats.js"></script>
+<script src="src/sim/world.js"></script>
+<script src="src/sim/events.js"></script>
+<script src="src/render/text.js"></script>
+<script src="src/render/pitchdraw.js"></script>
+<script src="src/render/crowd.js"></script>
+<script src="src/render/players.js"></script>
+<script src="src/render/ball.js"></script>
+<script src="src/render/fx.js"></script>
+<script src="src/render/hud.js"></script>
+<script src="src/render/overlays.js"></script>
+<script src="src/audio/synth.js"></script>
+<script src="src/game/scenes.js"></script>
+<script src="src/game/shots.js"></script>
+<script src="src/game/main.js"></script>
+</body>
+</html>
